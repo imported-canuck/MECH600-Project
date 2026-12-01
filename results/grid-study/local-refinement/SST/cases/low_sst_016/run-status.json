@@ -1,0 +1,13 @@
+{
+  "mesh_checked": true,
+  "mesh_geometry_audit": "cell_determinant_only",
+  "sha256": "4cfb8fc71bb203a881296df61c911b54bea5cef52d372ed65be212fc8671eb9e",
+  "status": "finished",
+  "exit_code": 0,
+  "wall_seconds": 3624.492250742005,
+  "nprocs": 4,
+  "openfoam_version": "v2312",
+  "decomposed": true,
+  "solve_started": true,
+  "latest_iteration": 12000
+}

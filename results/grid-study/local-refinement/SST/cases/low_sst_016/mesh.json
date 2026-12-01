@@ -1,0 +1,35 @@
+{
+  "backend": "gmsh",
+  "cells": 257688,
+  "nodes": 517942,
+  "fluid_area": 97.46165975471332,
+  "min_cell_volume_m3": 8.267096979607724e-14,
+  "chord": 0.2,
+  "span": 0.002,
+  "outer_extent_in_chords": 25.0,
+  "level": "medium",
+  "wall_treatment": "resolved",
+  "alpha_deg": 10.0,
+  "transition_mesh": true,
+  "bubble_refinement_upper": true,
+  "bubble_refinement_band_over_c": [
+    0.005,
+    0.16
+  ],
+  "wall_faces_upper": 581,
+  "wall_faces_lower": 360,
+  "normal_cells": 216,
+  "wake_cells": 126,
+  "first_cell_height_over_c": 6.5835497453624065e-06,
+  "first_cell_height_m": 1.3167099490724815e-06,
+  "nose_streamwise_spacing_over_c": 0.00011308214122607296,
+  "max_streamwise_spacing_before_x_c_0p15": 0.0005290770422448077,
+  "mean_bubble_band_streamwise_spacing_over_c": 0.00035117940726210145,
+  "trailing_edge_streamwise_spacing_over_c": 0.00015540899958921273,
+  "min_corner_cross_product_m2": 4.133545975399867e-11,
+  "boundary_faces": {
+    "airfoil": 941,
+    "farfield": 1625,
+    "frontAndBack": 515376
+  }
+}

@@ -1,0 +1,32 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    location    "0";
+    object      omega;
+}
+
+dimensions      [0 0 -1 0 0 0 0];
+internalField   uniform 22.360679775;
+
+boundaryField
+{
+    airfoil
+    {
+        type omegaWallFunction;
+        value uniform 22.360679775;
+    }
+
+    farfield
+    {
+        type freestream;
+        freestreamValue uniform 22.360679775;
+        value uniform 22.360679775;
+    }
+
+    frontAndBack
+    {
+        type empty;
+    }
+}
