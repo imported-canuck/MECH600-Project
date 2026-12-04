@@ -42,9 +42,9 @@ if __name__ == '__main__':
         ymin, ymax, yavg = read_yplus(case)
         print(f'{case:11s} {ymin:8.3f} {ymax:8.3f} {yavg:8.3f}')
 
-    #Grid study plot
+    # Grid study plot
     grid = ['sst_L0', 'sst_L1', 'sst_L2']
-    h = [math.sqrt(CELLS['sst_L2'] / CELLS[c]) for c in grid]
+    h = [math.sqrt(CELLS['sst_L2'] / CELLS[c]) for c in grid]     # cell size relative to fine mesh
     fig, ax = plt.subplots(1, 2, figsize=(10, 3.8))
     for j, (name, label) in enumerate([('cl', '$C_L$'), ('cd', '$C_D$')]):
         vals = [res[c][name] for c in grid]
@@ -57,3 +57,24 @@ if __name__ == '__main__':
     fig.savefig('grid_study.png', dpi=200)
     plt.close(fig)
     print('wrote grid_study.png')
+
+    labels = ['SST L0', 'SST L1', 'SST L2', 'SST 200c', 'SA L2', 'SST wall fn']
+    x = np.arange(len(CASES))
+    fig, ax = plt.subplots(1, 2, figsize=(11, 3.8))
+    for j, (name, label, exp) in enumerate([('cl', '$C_L$', CL_EXP), ('cd', '$C_D$', CD_EXP)]):
+        vals = [res[c][name] for c in CASES]
+        uncs = [res[c][name + '_unc'] for c in CASES]
+        a = ax[j]
+        for i in range(len(CASES)):
+            a.errorbar(x[i], vals[i], yerr=uncs[i], fmt='o', ms=8, capsize=4, color=f'C{i}')
+        a.axhline(exp, color='k', ls='--', lw=1.2, label='Ladson (1988)')
+        a.set_xticks(x)
+        a.set_xticklabels(labels, rotation=30, ha='right', fontsize=8)
+        a.set_ylabel(label)
+        a.grid(alpha=0.3)
+        a.legend(fontsize=8)
+    fig.suptitle('All cases vs experiment (1000-iteration averages)', fontsize=11)
+    fig.tight_layout()
+    fig.savefig('cases_vs_ladson.png', dpi=200)
+    plt.close(fig)
+    print('wrote cases_vs_ladson.png')
