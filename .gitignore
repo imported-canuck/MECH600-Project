@@ -42,7 +42,7 @@ tempCodeRunnerFile.py
 processor[0-9]*/
 processors[0-9]*/
 postProcessing/
-constant/polyMesh/
+**/constant/polyMesh/
 dynamicCode/
 VTK/
 *.foam
