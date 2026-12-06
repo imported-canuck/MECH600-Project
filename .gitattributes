@@ -1,1 +1,5 @@
+# Keep cluster entry points portable from Windows checkouts.
+*.sh text eol=lf
 *.sbatch text eol=lf
+*.py text eol=lf
+*.npz binary
