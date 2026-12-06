@@ -1,0 +1,428 @@
+{
+  "sst_L0_Tu016": {
+    "inputs": "low-sst-tu016",
+    "mesh": "low-L0.dict",
+    "ranks": 4,
+    "stages": [
+      500,
+      12000
+    ],
+    "case": {
+      "group": "low",
+      "chord": 0.2,
+      "speed": 10.0,
+      "reynolds": 130000,
+      "alpha": 10.0,
+      "radius": 100.0,
+      "level": "coarse",
+      "model": "kOmegaSST",
+      "wall_treatment": "resolved",
+      "tu": 0.16,
+      "length_scale": 0.01,
+      "iterations": 12000,
+      "transition_mesh": true,
+      "id": "sst_L0_Tu016",
+      "span": 0.002,
+      "nu": 1.5384615384615384e-05,
+      "flavor": "openfoam-com",
+      "nprocs": 4,
+      "warmup": 500,
+      "write_interval": 250,
+      "mesh_backend": "blockMesh",
+      "initialization": "uniform",
+      "pressure_coupling": "SIMPLE"
+    },
+    "mesh_info": {
+      "cells": 36000,
+      "first_cell_height_over_c": 3e-06,
+      "inner_band_over_c": 0.1,
+      "wake_half_band_over_c": 0.1,
+      "radius_over_c": 100.0,
+      "generator_commit": "e6532848d22b1728c72a01c0431b270ca182548e"
+    }
+  },
+  "sst_L1_Tu016": {
+    "inputs": "low-sst-tu016",
+    "mesh": "low-L1.dict",
+    "ranks": 4,
+    "stages": [
+      500,
+      12000
+    ],
+    "case": {
+      "group": "low",
+      "chord": 0.2,
+      "speed": 10.0,
+      "reynolds": 130000,
+      "alpha": 10.0,
+      "radius": 100.0,
+      "level": "medium",
+      "model": "kOmegaSST",
+      "wall_treatment": "resolved",
+      "tu": 0.16,
+      "length_scale": 0.01,
+      "iterations": 12000,
+      "transition_mesh": true,
+      "id": "sst_L1_Tu016",
+      "span": 0.002,
+      "nu": 1.5384615384615384e-05,
+      "flavor": "openfoam-com",
+      "nprocs": 4,
+      "warmup": 500,
+      "write_interval": 250,
+      "mesh_backend": "blockMesh",
+      "initialization": "uniform",
+      "pressure_coupling": "SIMPLE"
+    },
+    "mesh_info": {
+      "cells": 81000,
+      "first_cell_height_over_c": 2e-06,
+      "inner_band_over_c": 0.1,
+      "wake_half_band_over_c": 0.1,
+      "radius_over_c": 100.0,
+      "generator_commit": "e6532848d22b1728c72a01c0431b270ca182548e"
+    }
+  },
+  "sst_L1_Tu100": {
+    "inputs": "low-sst-tu100",
+    "mesh": "low-L1.dict",
+    "ranks": 4,
+    "stages": [
+      500,
+      12000
+    ],
+    "case": {
+      "group": "low",
+      "chord": 0.2,
+      "speed": 10.0,
+      "reynolds": 130000,
+      "alpha": 10.0,
+      "radius": 100.0,
+      "level": "medium",
+      "model": "kOmegaSST",
+      "wall_treatment": "resolved",
+      "tu": 1.0,
+      "length_scale": 0.01,
+      "iterations": 12000,
+      "transition_mesh": true,
+      "id": "sst_L1_Tu100",
+      "span": 0.002,
+      "nu": 1.5384615384615384e-05,
+      "flavor": "openfoam-com",
+      "nprocs": 4,
+      "warmup": 500,
+      "write_interval": 250,
+      "mesh_backend": "blockMesh",
+      "initialization": "uniform",
+      "pressure_coupling": "SIMPLE"
+    },
+    "mesh_info": {
+      "cells": 81000,
+      "first_cell_height_over_c": 2e-06,
+      "inner_band_over_c": 0.1,
+      "wake_half_band_over_c": 0.1,
+      "radius_over_c": 100.0,
+      "generator_commit": "e6532848d22b1728c72a01c0431b270ca182548e"
+    }
+  },
+  "sst_L2_Tu016": {
+    "inputs": "low-sst-tu016",
+    "mesh": "low-L2.dict",
+    "ranks": 7,
+    "stages": [
+      500,
+      12000
+    ],
+    "case": {
+      "group": "low",
+      "chord": 0.2,
+      "speed": 10.0,
+      "reynolds": 130000,
+      "alpha": 10.0,
+      "radius": 100.0,
+      "level": "fine",
+      "model": "kOmegaSST",
+      "wall_treatment": "resolved",
+      "tu": 0.16,
+      "length_scale": 0.01,
+      "iterations": 12000,
+      "transition_mesh": true,
+      "id": "sst_L2_Tu016",
+      "span": 0.002,
+      "nu": 1.5384615384615384e-05,
+      "flavor": "openfoam-com",
+      "nprocs": 7,
+      "warmup": 500,
+      "write_interval": 250,
+      "mesh_backend": "blockMesh",
+      "initialization": "uniform",
+      "pressure_coupling": "SIMPLE"
+    },
+    "mesh_info": {
+      "cells": 181980,
+      "first_cell_height_over_c": 1.3333333333333334e-06,
+      "inner_band_over_c": 0.1,
+      "wake_half_band_over_c": 0.1,
+      "radius_over_c": 100.0,
+      "generator_commit": "e6532848d22b1728c72a01c0431b270ca182548e"
+    }
+  },
+  "sstlm_L1_Tu010": {
+    "inputs": "low-sstlm-tu010",
+    "mesh": "low-L1.dict",
+    "ranks": 4,
+    "stages": [
+      500,
+      12000
+    ],
+    "case": {
+      "group": "low",
+      "chord": 0.2,
+      "speed": 10.0,
+      "reynolds": 130000,
+      "alpha": 10.0,
+      "radius": 100.0,
+      "level": "medium",
+      "model": "kOmegaSSTLM",
+      "wall_treatment": "resolved",
+      "tu": 0.1,
+      "length_scale": 0.01,
+      "iterations": 12000,
+      "transition_mesh": true,
+      "id": "sstlm_L1_Tu010",
+      "span": 0.002,
+      "nu": 1.5384615384615384e-05,
+      "flavor": "openfoam-com",
+      "nprocs": 4,
+      "warmup": 500,
+      "write_interval": 250,
+      "mesh_backend": "blockMesh",
+      "initialization": "uniform",
+      "pressure_coupling": "SIMPLE"
+    },
+    "mesh_info": {
+      "cells": 81000,
+      "first_cell_height_over_c": 2e-06,
+      "inner_band_over_c": 0.1,
+      "wake_half_band_over_c": 0.1,
+      "radius_over_c": 100.0,
+      "generator_commit": "e6532848d22b1728c72a01c0431b270ca182548e"
+    }
+  },
+  "sstlm_L1_Tu100": {
+    "inputs": "low-sstlm-tu100",
+    "mesh": "low-L1.dict",
+    "ranks": 4,
+    "stages": [
+      500,
+      12000
+    ],
+    "case": {
+      "group": "low",
+      "chord": 0.2,
+      "speed": 10.0,
+      "reynolds": 130000,
+      "alpha": 10.0,
+      "radius": 100.0,
+      "level": "medium",
+      "model": "kOmegaSSTLM",
+      "wall_treatment": "resolved",
+      "tu": 1.0,
+      "length_scale": 0.01,
+      "iterations": 12000,
+      "transition_mesh": true,
+      "id": "sstlm_L1_Tu100",
+      "span": 0.002,
+      "nu": 1.5384615384615384e-05,
+      "flavor": "openfoam-com",
+      "nprocs": 4,
+      "warmup": 500,
+      "write_interval": 250,
+      "mesh_backend": "blockMesh",
+      "initialization": "uniform",
+      "pressure_coupling": "SIMPLE"
+    },
+    "mesh_info": {
+      "cells": 81000,
+      "first_cell_height_over_c": 2e-06,
+      "inner_band_over_c": 0.1,
+      "wake_half_band_over_c": 0.1,
+      "radius_over_c": 100.0,
+      "generator_commit": "e6532848d22b1728c72a01c0431b270ca182548e"
+    }
+  },
+  "low_L0_control": {
+    "inputs": "low-sstlm-tu016",
+    "mesh": "low-L0.dict",
+    "ranks": 4,
+    "stages": [
+      500,
+      12000
+    ],
+    "case": {
+      "group": "low",
+      "chord": 0.2,
+      "speed": 10.0,
+      "reynolds": 130000,
+      "alpha": 10.0,
+      "radius": 100.0,
+      "level": "coarse",
+      "model": "kOmegaSSTLM",
+      "wall_treatment": "resolved",
+      "tu": 0.16,
+      "length_scale": 0.01,
+      "iterations": 12000,
+      "transition_mesh": true,
+      "id": "low_L0_control",
+      "span": 0.002,
+      "nu": 1.5384615384615384e-05,
+      "flavor": "openfoam-com",
+      "nprocs": 4,
+      "warmup": 500,
+      "write_interval": 250,
+      "mesh_backend": "blockMesh",
+      "initialization": "uniform",
+      "pressure_coupling": "SIMPLE"
+    },
+    "mesh_info": {
+      "cells": 36000,
+      "first_cell_height_over_c": 3e-06,
+      "inner_band_over_c": 0.1,
+      "wake_half_band_over_c": 0.1,
+      "radius_over_c": 100.0,
+      "generator_commit": "e6532848d22b1728c72a01c0431b270ca182548e"
+    }
+  },
+  "low_L1_control": {
+    "inputs": "low-sstlm-tu016",
+    "mesh": "low-L1.dict",
+    "ranks": 4,
+    "stages": [
+      500,
+      12000
+    ],
+    "case": {
+      "group": "low",
+      "chord": 0.2,
+      "speed": 10.0,
+      "reynolds": 130000,
+      "alpha": 10.0,
+      "radius": 100.0,
+      "level": "medium",
+      "model": "kOmegaSSTLM",
+      "wall_treatment": "resolved",
+      "tu": 0.16,
+      "length_scale": 0.01,
+      "iterations": 12000,
+      "transition_mesh": true,
+      "id": "low_L1_control",
+      "span": 0.002,
+      "nu": 1.5384615384615384e-05,
+      "flavor": "openfoam-com",
+      "nprocs": 4,
+      "warmup": 500,
+      "write_interval": 250,
+      "mesh_backend": "blockMesh",
+      "initialization": "uniform",
+      "pressure_coupling": "SIMPLE"
+    },
+    "mesh_info": {
+      "cells": 81000,
+      "first_cell_height_over_c": 2e-06,
+      "inner_band_over_c": 0.1,
+      "wake_half_band_over_c": 0.1,
+      "radius_over_c": 100.0,
+      "generator_commit": "e6532848d22b1728c72a01c0431b270ca182548e"
+    }
+  },
+  "low_L2_control": {
+    "inputs": "low-sstlm-tu016",
+    "mesh": "low-L2.dict",
+    "ranks": 7,
+    "stages": [
+      500,
+      12000
+    ],
+    "case": {
+      "group": "low",
+      "chord": 0.2,
+      "speed": 10.0,
+      "reynolds": 130000,
+      "alpha": 10.0,
+      "radius": 100.0,
+      "level": "fine",
+      "model": "kOmegaSSTLM",
+      "wall_treatment": "resolved",
+      "tu": 0.16,
+      "length_scale": 0.01,
+      "iterations": 12000,
+      "transition_mesh": true,
+      "id": "low_L2_control",
+      "span": 0.002,
+      "nu": 1.5384615384615384e-05,
+      "flavor": "openfoam-com",
+      "nprocs": 7,
+      "warmup": 500,
+      "write_interval": 250,
+      "mesh_backend": "blockMesh",
+      "initialization": "uniform",
+      "pressure_coupling": "SIMPLE"
+    },
+    "mesh_info": {
+      "cells": 181980,
+      "first_cell_height_over_c": 1.3333333333333334e-06,
+      "inner_band_over_c": 0.1,
+      "wake_half_band_over_c": 0.1,
+      "radius_over_c": 100.0,
+      "generator_commit": "e6532848d22b1728c72a01c0431b270ca182548e"
+    }
+  },
+  "sst_L0_relax05": {
+    "inputs": "high-sst-050",
+    "mesh": "high-L0.dict",
+    "ranks": 8,
+    "stages": [
+      15000,
+      25000
+    ]
+  },
+  "sst_L1_relax05": {
+    "inputs": "high-sst-050",
+    "mesh": "high-L1.dict",
+    "ranks": 8,
+    "stages": [
+      15000,
+      25000,
+      30000
+    ]
+  },
+  "sst_L2_relax05": {
+    "inputs": "high-sst-050",
+    "mesh": "high-L2.dict",
+    "ranks": 8,
+    "stages": [
+      15000,
+      25000,
+      40000,
+      50000
+    ]
+  },
+  "sst_L1_original15k": {
+    "inputs": "high-sst-050",
+    "mesh": "high-L1.dict",
+    "ranks": 8,
+    "stages": [
+      15000
+    ],
+    "solution_override": "original.fvSolution"
+  },
+  "sst_L1_relax04": {
+    "inputs": "high-sst-050",
+    "mesh": "high-L1.dict",
+    "ranks": 8,
+    "stages": [
+      25000
+    ],
+    "solution_override": "relax04.fvSolution"
+  }
+}
