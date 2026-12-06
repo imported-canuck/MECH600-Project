@@ -1,0 +1,38 @@
+{
+  "sst_L0_Tu016": {
+    "model": "kOmegaSST",
+    "tu": 0.16,
+    "level": 0,
+    "ranks": 4
+  },
+  "sst_L1_Tu016": {
+    "model": "kOmegaSST",
+    "tu": 0.16,
+    "level": 1,
+    "ranks": 4
+  },
+  "sst_L2_Tu016": {
+    "model": "kOmegaSST",
+    "tu": 0.16,
+    "level": 2,
+    "ranks": 7
+  },
+  "sst_L1_Tu100": {
+    "model": "kOmegaSST",
+    "tu": 1.0,
+    "level": 1,
+    "ranks": 4
+  },
+  "sstlm_L1_Tu010": {
+    "model": "kOmegaSSTLM",
+    "tu": 0.1,
+    "level": 1,
+    "ranks": 4
+  },
+  "sstlm_L1_Tu100": {
+    "model": "kOmegaSSTLM",
+    "tu": 1.0,
+    "level": 1,
+    "ranks": 4
+  }
+}

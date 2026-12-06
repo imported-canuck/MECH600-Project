@@ -1,0 +1,10 @@
+{
+  "case": "sst_L0_Tu016",
+  "slurm_job": 1983,
+  "end_iteration": 12000,
+  "start_iteration": 0,
+  "mesh_sha256": "455ec26b660a681f50d6251ef2f895db44994638cd5ee4e2c26ee7a1eaf5adf9",
+  "exit_code": 0,
+  "pressure_coupling": "SIMPLE",
+  "mesh_generator_commit": "e6532848d22b1728c72a01c0431b270ca182548e"
+}

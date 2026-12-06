@@ -1,0 +1,12 @@
+{
+  "mesh_checked": true,
+  "mesh_geometry_audit": "teammate_grid_recorded_geometry_warnings",
+  "status": "finished",
+  "exit_code": 0,
+  "wall_seconds": 430.98871356999996,
+  "nprocs": 4,
+  "openfoam_version": "v2312",
+  "decomposed": true,
+  "solve_started": true,
+  "latest_iteration": 12000
+}
