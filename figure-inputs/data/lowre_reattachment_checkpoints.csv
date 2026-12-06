@@ -1,0 +1,10 @@
+case,model,grid,nominal_tu_pct,xr_over_c_10000,xr_over_c_11000,xr_over_c_12000,repository_source
+sst_L0_Tu016,SST,L0,0.16,0.05744729461082326,0.05750567985451613,0.05746118853994762,results2/low-re-100c-matched-12k/reports/sst_L0_Tu016/report-12000/reattachment-history.csv
+low_L0_control,SST-LM,L0,0.16,0.16114261678687725,0.17893337531727932,0.19806224961614122,results2/sst-lm-100c-relax07-05-12k/reports/low_L0_control/report-12000/reattachment-history.csv
+sst_L1_Tu016,SST,L1,0.16,0.06146232926238259,0.06148572149631177,0.06153138812322217,results2/low-re-100c-matched-12k/reports/sst_L1_Tu016/report-12000/reattachment-history.csv
+sst_L1_Tu100,SST,L1,1.0,0.03996362495010867,0.0399960047178886,0.03998843434396791,results2/low-re-100c-matched-12k/reports/sst_L1_Tu100/report-12000/reattachment-history.csv
+sstlm_L1_Tu010,SST-LM,L1,0.1,0.09985255554054674,0.09495010131231352,0.09307291645963262,results2/low-re-100c-matched-12k/reports/sstlm_L1_Tu010/report-12000/reattachment-history.csv
+low_L1_control,SST-LM,L1,0.16,0.15601068569497173,0.15579829521639807,0.15547315891328334,results2/sst-lm-100c-relax07-05-12k/reports/low_L1_control/report-12000/reattachment-history.csv
+sstlm_L1_Tu100,SST-LM,L1,1.0,0.06854608406502506,0.06475967422229863,0.06373868581419155,results2/low-re-100c-matched-12k/reports/sstlm_L1_Tu100/report-12000/reattachment-history.csv
+sst_L2_Tu016,SST,L2,0.16,0.07313833950585147,0.07367835425264205,0.07390458549103969,results2/low-re-100c-matched-12k/reports/sst_L2_Tu016/report-12000/reattachment-history.csv
+low_L2_control,SST-LM,L2,0.16,0.11444350702975367,0.1163796776822263,0.11913794351948932,results2/sst-lm-100c-relax07-05-12k/reports/low_L2_control/report-12000/reattachment-history.csv
