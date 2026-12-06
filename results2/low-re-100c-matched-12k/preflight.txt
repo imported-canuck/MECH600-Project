@@ -1,1 +1,0 @@
-Initial conditions, scaling, matched solver dictionaries, and rank counts verified. Runtime fingerprint enforced.

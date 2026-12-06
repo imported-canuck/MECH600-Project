@@ -1,6 +1,0 @@
-{
-  "chord": 0.2,
-  "tu": 1.0,
-  "pressure_coupling": "SIMPLE",
-  "metadata_source": "original final-runs.py and saved diagnostics"
-}

@@ -1,8 +1,0 @@
-{
-  "cells": 36000,
-  "first_cell_height_over_c": 3e-06,
-  "inner_band_over_c": 0.1,
-  "wake_half_band_over_c": 0.1,
-  "radius_over_c": 100.0,
-  "generator_commit": "e6532848d22b1728c72a01c0431b270ca182548e"
-}

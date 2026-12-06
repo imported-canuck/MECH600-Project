@@ -1,70 +1,50 @@
-# Local Python environments and caches
+# Local toolchains, editor settings and credentials
 .venv/
 venv/
-env/
-ENV/
 __pycache__/
-*.py[codz]
+*.py[cod]
 .pytest_cache/
-.mypy_cache/
-.ruff_cache/
 .ipynb_checkpoints/
-
-# Packaging and coverage
-/build/
-/dist/
-*.egg-info/
-.coverage
-.coverage.*
-/htmlcov/
-
-# Local settings and editor artifacts
+.vscode/
+.idea/
 .env
 .env.*
 !.env.example
-.envrc
-/.vscode/
-tempCodeRunnerFile.py
 .DS_Store
 Thumbs.db
+tempCodeRunnerFile.py
 
-# OpenFOAM and Slurm working directories
+# Prepare simulations in runs/ or a cluster scratch directory.
 /runs/
 /naca0012-runs/
 /naca0012-*-runs/
 /analysis-results/
+/results/
+/results2/
+/lowre-supplemental/
+/figure-inputs/
+/plotting/cache/
+/figs/
+/build/
+/dist/
+
+# Generated OpenFOAM fields, decompositions, meshes and diagnostics.
+# Initial conditions (0/ or 0.orig/) and system/blockMeshDict are source.
+[1-9][0-9]*/
+[1-9]/
+0.[0-9]*/
+processor[0-9]*/
+processors[0-9]*/
+postProcessing/
+constant/polyMesh/
+dynamicCode/
+VTK/
+*.foam
+*.msh
+log.*
+*.log
 slurm-*.out
-
-# Archived cases: generated fields, decompositions, meshes, and solver logs
-/results/**/cases/*/[1-9]*/
-/results/**/cases/*/0.[0-9]*/
-/results/**/cases/*/-[0-9]*/
-/results/**/cases/*/processor[0-9]*/
-/results/**/cases/*/processors[0-9]*/
-/results/**/constant/polyMesh/
-/results/**/cases/*/*.msh
-/results/**/cases/*/log.solve
-/results/**/cases/*/log.warmup
-/results/**/cases/*/log.decomposePar
-/results/**/cases/*/log.reconstructPar
-/results/**/logs/*.log
-/results/**/logs/*.out
-/results2/**/cases/*/[1-9]*/
-/results2/**/cases/*/0.[0-9]*/
-/results2/**/cases/*/-[0-9]*/
-/results2/**/cases/*/processor[0-9]*/
-/results2/**/cases/*/processors[0-9]*/
-/results2/**/constant/polyMesh/
-/results2/**/cases/*/*.msh
-/results2/**/cases/*/log.solve
-/results2/**/cases/*/log.warmup
-/results2/**/cases/*/log.decomposePar
-/results2/**/cases/*/log.reconstructPar
-/results2/**/logs/*.log
-/results2/**/logs/*.out
-
-# Solver restart archives and incomplete transfers
-/results/**/case.tar.gz
-/results/**/case.tar.gz.part
-/results2/**/case.tar.gz
-/results2/**/case.tar.gz.part
+*.err
+*.tar.gz
+*.tgz
+*.zip

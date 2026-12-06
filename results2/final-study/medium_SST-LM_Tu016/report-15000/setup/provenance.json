@@ -1,8 +1,0 @@
-{
-  "slurm_job": 1428,
-  "case": "medium_SST-LM_Tu016",
-  "end_iteration": 15000,
-  "restart_archive": "/project/60004/carslan04/mech600-lowre-final.mjCDwf/follow-up/medium_SST-LM_Tu016_15000/case.tar.gz",
-  "mesh_sha256": "91faebe99e25da153ed71087003348f30e1d5c3098f4ef8068e6cd6f5ae6df9e",
-  "exit_code": 0
-}
